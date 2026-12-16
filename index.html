@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Empório Vitório | Mercado premium na Barra Sul · Balneário Camboriú</title>
+  <meta name="description" content="Padaria, hortifruti, carnes e adega curada na Barra Sul. Atendimento humano, delivery rápido e qualidade de mercado de bairro — sem filas de supermercado." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PLB74RLX');</script>
+
+  <style>
+    :root {
+      /* KV Empório Vitório — live emporiovitorio.com.br */
+      --ev-green: #16a34a;
+      --ev-green-dark: #235c36;
+      --ev-green-route: #2e9e41;
+      --ev-gold: #fdc560;
+      --ev-orange: #d87a15;
+      --ev-ink: rgba(0, 0, 0, 0.87);
+      --ev-muted: #242424;
+      --ev-bg: #ffffff;
+      --ev-bg-soft: #fbfbfb;
+      --ev-bg-muted: #f8f8f8;
+      --ev-wa: #25d366;
+      --line: #e8e8e8;
+      --shadow: 0 18px 48px rgba(0, 0, 0, 0.08);
+      --radius: 12px;
+      --max: 1180px;
+      --pad-x: clamp(1.1rem, 3vw, 2rem);
+      --ev-black: #0a0a0a;
+      --ev-gold-panel: #c4972c;
+      --ev-hero: url('assets/ev-kv-hero-banner.png');
+      --ev-logo: url('https://cdn.landingpage.app.br/www.emporiovitorio.com.br/1782343217/imagens/desktop/3343048_1_176912468168216326.png');
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Open Sans', system-ui, sans-serif;
+      background: var(--ev-bg);
+      color: var(--ev-ink);
+      -webkit-font-smoothing: antialiased;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(var(--max), calc(100% - var(--pad-x) * 2)); margin-inline: auto; }
+
+    /* Header */
+    .topbar {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(255, 255, 255, 0.95);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 1rem; padding: 0.85rem 0;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 0.75rem;
+    }
+    .brand-logo {
+      height: 44px; width: auto; max-width: 160px; object-fit: contain;
+    }
+    .brand-name {
+      font-family: 'Inter', sans-serif;
+      font-size: clamp(1.1rem, 2vw, 1.35rem);
+      font-weight: 600; letter-spacing: -0.01em;
+      color: var(--ev-ink);
+    }
+    .nav { display: none; gap: 1.4rem; font-size: 0.92rem; font-weight: 600; color: var(--ev-muted); }
+    .nav a:hover { color: var(--ev-green-dark); }
+    .top-actions { display: flex; align-items: center; gap: 0.55rem; }
+    .lang-switch {
+      display: inline-flex; padding: 3px; border-radius: 999px;
+      background: var(--ev-bg-soft); border: 1px solid var(--line);
+    }
+    .lang-switch button {
+      border: 0; background: transparent; cursor: pointer;
+      font: inherit; font-size: 0.78rem; font-weight: 700;
+      padding: 0.35rem 0.65rem; border-radius: 999px; color: var(--ev-muted);
+    }
+    .lang-switch button.is-active { background: var(--ev-green); color: #fff; }
+
+    .btn {
+      border: 0; border-radius: 999px; cursor: pointer;
+      font: inherit; font-weight: 700; font-size: 0.92rem;
+      display: inline-flex; align-items: center; justify-content: center;
+      gap: 0.45rem; padding: 0.85rem 1.25rem; transition: 0.18s ease;
+      white-space: nowrap;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-wine { background: var(--ev-green); color: #fff; box-shadow: 0 8px 20px rgba(22, 163, 74, 0.28); }
+    .btn-wine:hover { background: var(--ev-green-dark); }
+    .btn-gold { background: var(--ev-gold); color: var(--ev-ink); box-shadow: 0 8px 20px rgba(253, 197, 96, 0.35); }
+    .btn-ghost { background: rgba(255,255,255,0.15); color: #fff; border: 1px solid rgba(255,255,255,0.35); }
+    .btn-outline { background: #fff; color: var(--ev-green-dark); border: 1px solid var(--line); }
+    .btn-route { background: var(--ev-green-route); color: #fff; box-shadow: 0 8px 20px rgba(46, 158, 65, 0.28); }
+    .btn-wa { background: var(--ev-wa); color: #fff; box-shadow: 0 8px 20px rgba(37, 211, 102, 0.28); }
+
+    /* Hero */
+    .hero {
+      position: relative; overflow: hidden;
+      background: var(--ev-black);
+      color: #fff;
+    }
+    .hero::before {
+      content: ""; position: absolute; inset: 0;
+      background:
+        linear-gradient(105deg, rgba(0, 0, 0, 0.82) 0%, rgba(0, 0, 0, 0.48) 46%, rgba(196, 151, 44, 0.14) 100%),
+        var(--ev-hero) center/cover;
+    }
+    .hero-grid {
+      position: relative; z-index: 1;
+      display: grid; grid-template-columns: 1.05fr 0.95fr;
+      gap: clamp(1.5rem, 4vw, 3rem);
+      align-items: center;
+      padding: clamp(3.5rem, 8vw, 6rem) 0 clamp(3rem, 6vw, 4.5rem);
+    }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--ev-gold);
+      margin-bottom: 1rem;
+    }
+    .eyebrow::before { content: ""; width: 28px; height: 1px; background: var(--ev-gold); }
+    .accent-gold { color: var(--ev-gold); }
+    .hero h1 {
+      font-family: 'Inter', sans-serif;
+      font-size: clamp(2.4rem, 5.5vw, 4.2rem);
+      line-height: 0.98; letter-spacing: -0.02em;
+      margin: 0 0 1.1rem; max-width: 14ch;
+    }
+    .hero-lead {
+      font-size: clamp(1rem, 1.8vw, 1.15rem);
+      line-height: 1.65; color: rgba(255,255,255,0.88);
+      max-width: 52ch; margin: 0 0 1.6rem;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .hero-chips { display: flex; flex-wrap: wrap; gap: 0.55rem; margin-top: 1.4rem; }
+    .chip {
+      font-size: 0.78rem; font-weight: 700; padding: 0.45rem 0.8rem;
+      border-radius: 999px; background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.16);
+    }
+    .hero-panel {
+      position: relative; min-height: clamp(320px, 42vw, 480px);
+      border-radius: calc(var(--radius) + 6px);
+      overflow: hidden; box-shadow: var(--shadow);
+      border: 1px solid rgba(255,255,255,0.14);
+    }
+    .hero-panel img { width: 100%; height: 100%; object-fit: cover; }
+    .hero-panel-cap {
+      position: absolute; left: 1rem; right: 1rem; bottom: 1rem;
+      padding: 1rem 1.1rem; border-radius: 16px;
+      background: rgba(255,255,255,0.96); color: var(--ev-ink);
+      font-weight: 600; line-height: 1.45;
+      box-shadow: 0 16px 40px rgba(0,0,0,0.18);
+    }
+    .hero-panel-cap strong { display: block; font-family: 'Inter', sans-serif; font-size: 1.2rem; font-weight: 600; margin-bottom: 0.2rem; }
+
+    /* Strip */
+    .strip {
+      background: var(--ev-bg); border-block: 1px solid var(--line);
+      padding: 1.1rem 0;
+    }
+    .strip-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.75rem;
+    }
+    .strip-item {
+      text-align: center; padding: 0.65rem 0.5rem;
+      font-size: 0.82rem; font-weight: 700; color: var(--ev-green-dark);
+    }
+    .strip-item span { display: block; font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ev-muted); margin-bottom: 0.25rem; font-weight: 600; }
+
+    /* Sections */
+    section { padding: clamp(3rem, 7vw, 5rem) 0; }
+    .section-head { max-width: 680px; margin-bottom: clamp(1.8rem, 4vw, 2.6rem); }
+    .section-head h2 {
+      font-family: 'Inter', sans-serif;
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.02; margin: 0 0 0.75rem; letter-spacing: -0.02em;
+    }
+    .section-head p { margin: 0; color: var(--ev-muted); font-size: 1.02rem; line-height: 1.65; }
+
+    .cat-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem;
+    }
+    .cat-card {
+      position: relative; min-height: 280px; border-radius: var(--radius);
+      overflow: hidden; color: #fff; display: flex; flex-direction: column; justify-content: flex-end;
+      padding: 1.25rem; isolation: isolate;
+    }
+    .cat-card::before {
+      content: ""; position: absolute; inset: 0; z-index: -2;
+      background: center/cover no-repeat;
+      transform: scale(1.02); transition: transform 0.5s ease;
+    }
+    .cat-card:hover::before { transform: scale(1.08); }
+    .cat-card::after {
+      content: ""; position: absolute; inset: 0; z-index: -1;
+      background: linear-gradient(180deg, rgba(0,0,0,0.05) 0%, rgba(26,21,18,0.82) 100%);
+    }
+    .cat-card .tag {
+      font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em;
+      text-transform: uppercase; opacity: 0.9; margin-bottom: 0.35rem;
+    }
+    .cat-card h3 {
+      font-family: 'Inter', sans-serif;
+      font-size: 1.75rem; margin: 0 0 0.35rem; line-height: 1;
+    }
+    .cat-card p { margin: 0; font-size: 0.86rem; line-height: 1.45; opacity: 0.92; }
+    .cat-padaria::before { background-image: url('assets/ev-gads-padaria.jpg'); }
+    .cat-horti::before { background-image: url('assets/ev-gads-hortifruti.jpg'); }
+    .cat-carnes::before { background-image: url('assets/ev-gads-acougue.jpg'); }
+    .cat-mercado::before { background-image: url('assets/ev-gads-mercado.jpg'); }
+
+    .promo-band {
+      background: var(--ev-bg-soft);
+      color: var(--ev-ink);
+      border: 1px solid var(--ev-orange);
+      border-radius: calc(var(--radius) + 2px);
+      padding: clamp(1.5rem, 3vw, 2.2rem);
+      display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 1.25rem; align-items: center;
+    }
+    .promo-list { display: grid; gap: 0.65rem; margin: 0; padding: 0; list-style: none; }
+    .promo-list li {
+      display: flex; gap: 0.75rem; align-items: flex-start;
+      padding: 0.75rem 0.9rem; border-radius: 14px;
+      background: var(--ev-bg); border: 1px solid var(--line);
+      font-size: 0.92rem; line-height: 1.45;
+    }
+    .promo-list strong { color: var(--ev-orange); min-width: 5.5rem; }
+
+    .split {
+      display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.25rem, 3vw, 2rem);
+      align-items: stretch;
+    }
+    .split-media {
+      border-radius: var(--radius); overflow: hidden; min-height: 360px;
+      box-shadow: var(--shadow);
+    }
+    .split-media img { width: 100%; height: 100%; object-fit: cover; }
+    .split-copy {
+      background: var(--ev-bg-soft); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: clamp(1.4rem, 3vw, 2rem);
+      display: flex; flex-direction: column; justify-content: center;
+    }
+    .benefits { display: grid; gap: 0.85rem; margin: 1.2rem 0 1.5rem; }
+    .benefit {
+      display: flex; gap: 0.75rem; align-items: flex-start;
+      padding-bottom: 0.85rem; border-bottom: 1px solid var(--line);
+    }
+    .benefit:last-child { border-bottom: 0; padding-bottom: 0; }
+    .benefit-icon {
+      width: 40px; height: 40px; border-radius: 12px; flex-shrink: 0;
+      background: rgba(35, 92, 54, 0.12); color: var(--ev-green-dark);
+      display: grid; place-items: center; font-size: 1.1rem;
+    }
+    .benefit strong { display: block; margin-bottom: 0.15rem; }
+    .benefit span { color: var(--ev-muted); font-size: 0.9rem; line-height: 1.5; }
+
+    .test-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+    .test-card {
+      background: var(--ev-bg-soft); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 1.35rem;
+      box-shadow: 0 8px 24px rgba(26,21,18,0.04);
+    }
+    .stars { color: var(--ev-gold); letter-spacing: 0.08em; margin-bottom: 0.75rem; font-size: 0.9rem; }
+    .test-card p { margin: 0 0 1rem; line-height: 1.65; color: var(--ev-muted); font-size: 0.95rem; }
+    .test-meta span { font-size: 0.78rem; color: var(--ev-muted); }
+
+    .location {
+      background: var(--ev-bg-soft); border: 1px solid var(--line);
+      border-radius: calc(var(--radius) + 4px); overflow: hidden;
+      display: grid; grid-template-columns: 1.1fr 0.9fr;
+    }
+    .location-copy { padding: clamp(1.4rem, 3vw, 2rem); }
+    .location-copy address { font-style: normal; color: var(--ev-muted); line-height: 1.65; margin: 0.75rem 0 1.25rem; }
+    .location-map {
+      min-height: 280px;
+      background: url('assets/ev-gads-interno.jpg') center/cover;
+      position: relative;
+    }
+    .location-map::after {
+      content: ""; position: absolute; inset: 0;
+      background: linear-gradient(90deg, rgba(247,242,234,0.15), rgba(92,35,40,0.25));
+    }
+
+    .faq { max-width: 780px; margin-inline: auto; }
+    .ev-faq-item { border-bottom: 1px solid var(--line); }
+    .ev-faq-q {
+      width: 100%; text-align: left; border: 0; background: transparent;
+      padding: 1.1rem 0; font: inherit; font-weight: 700; font-size: 1rem;
+      cursor: pointer; display: flex; justify-content: space-between; gap: 1rem;
+    }
+    .ev-faq-q::after { content: "+"; color: var(--ev-green); font-size: 1.2rem; }
+    .ev-faq-item.is-open .ev-faq-q::after { content: "−"; }
+    .ev-faq-a { max-height: 0; overflow: hidden; transition: max-height 0.25s ease; }
+    .ev-faq-item.is-open .ev-faq-a { max-height: 220px; }
+    .ev-faq-a p { margin: 0 0 1rem; color: var(--ev-muted); line-height: 1.65; font-size: 0.95rem; }
+
+    footer {
+      background: var(--ev-green-dark); color: rgba(255,255,255,0.88);
+      padding: 2rem 0 6.5rem; font-size: 0.88rem;
+    }
+    footer .wrap { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; align-items: center; }
+
+    /* Sticky */
+    #ev-sticky {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 35;
+      transform: translateY(110%); transition: transform 0.25s ease;
+      background: rgba(26,21,18,0.96); backdrop-filter: blur(10px);
+      border-top: 1px solid rgba(255,255,255,0.08);
+      padding: 0.65rem var(--pad-x);
+    }
+    #ev-sticky.is-visible { transform: translateY(0); }
+    .sticky-inner {
+      width: min(var(--max), 100%); margin-inline: auto;
+      display: grid; grid-template-columns: 1fr auto auto auto; gap: 0.5rem; align-items: center;
+    }
+    .sticky-label { color: #fff; font-size: 0.82rem; font-weight: 600; }
+    .sticky-inner .btn { padding: 0.7rem 0.95rem; font-size: 0.82rem; }
+
+    /* Modal */
+    #ev-overlay {
+      position: fixed; inset: 0; z-index: 50;
+      display: grid; place-items: center; padding: 1rem;
+      background: rgba(26,21,18,0.62); opacity: 0; pointer-events: none;
+      transition: opacity 0.2s ease;
+    }
+    #ev-overlay.ev-open { opacity: 1; pointer-events: auto; }
+    #ev-modal {
+      width: 100%; max-width: 440px; background: var(--ev-bg);
+      border-radius: 22px; padding: 1.6rem 1.4rem;
+      box-shadow: 0 28px 80px rgba(0,0,0,0.28);
+      transform: translateY(16px) scale(0.98); transition: transform 0.2s ease;
+      position: relative;
+    }
+    #ev-overlay.ev-open #ev-modal { transform: translateY(0) scale(1); }
+    #ev-close {
+      position: absolute; top: 0.85rem; right: 0.85rem;
+      border: 0; background: var(--ev-bg-muted); width: 34px; height: 34px;
+      border-radius: 50%; cursor: pointer; font-size: 1.1rem; color: var(--ev-muted);
+    }
+    #ev-modal h2 {
+      font-family: 'Inter', sans-serif;
+      font-size: 1.85rem; margin: 0 0 0.35rem; color: var(--ev-green-dark);
+    }
+    #ev-modal p { margin: 0 0 1rem; color: var(--ev-muted); line-height: 1.5; font-size: 0.92rem; }
+    .ev-field { display: grid; gap: 0.35rem; margin-bottom: 0.85rem; }
+    .ev-field label { font-size: 0.78rem; font-weight: 700; color: var(--ev-muted); }
+    .ev-field input {
+      border: 1px solid var(--line); border-radius: 12px;
+      padding: 0.8rem 0.9rem; font: inherit; background: #fff;
+    }
+    .ev-field input.ev-error { border-color: #c0392b; }
+    .ev-skip {
+      display: block; text-align: center; margin-top: 0.75rem;
+      font-size: 0.82rem; color: var(--ev-muted); text-decoration: underline;
+      cursor: pointer; background: none; border: 0; width: 100%;
+    }
+
+    .ev-reveal { opacity: 0; transform: translateY(18px); transition: 0.55s ease; }
+    .ev-reveal.is-in { opacity: 1; transform: translateY(0); }
+
+    @media (min-width: 900px) {
+      .nav { display: flex; }
+    }
+    @media (max-width: 960px) {
+      .hero-grid, .split, .location, .promo-band { grid-template-columns: 1fr; }
+      .cat-grid { grid-template-columns: repeat(2, 1fr); }
+      .strip-grid { grid-template-columns: repeat(2, 1fr); }
+      .test-grid { grid-template-columns: 1fr; }
+      .sticky-inner { grid-template-columns: 1fr 1fr 1fr; }
+      .sticky-label { display: none; }
+    }
+    @media (max-width: 560px) {
+      .cat-grid { grid-template-columns: 1fr; }
+      .hero h1 { max-width: none; }
+      .sticky-inner { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PLB74RLX" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a href="#" class="brand" aria-label="Empório Vitório">
+        <img class="brand-logo" src="https://cdn.landingpage.app.br/www.emporiovitorio.com.br/1782343217/imagens/desktop/3343048_1_176912468168216326.png" alt="Empório Vitório" width="160" height="44" />
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#categorias" data-i18n="nav_categories">Categorias</a>
+        <a href="#delivery" data-i18n="nav_delivery">Delivery</a>
+        <a href="#depoimentos" data-i18n="nav_reviews">Depoimentos</a>
+        <a href="#local" data-i18n="nav_location">Como chegar</a>
+      </nav>
+      <div class="top-actions">
+        <div class="lang-switch" aria-label="Idioma">
+          <button type="button" data-lang-btn="pt" class="is-active">PT</button>
+          <button type="button" data-lang-btn="es">ES</button>
+        </div>
+        <button class="btn btn-wa" type="button" data-ev-wa="geral" data-i18n="cta_wa_short">WhatsApp</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" aria-label="Apresentação">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow" data-i18n="hero_eyebrow">Barra Sul · Balneário Camboriú</div>
+        <h1><span data-i18n="hero_title_1">Seu mercado de bairro,</span> <span class="accent-gold" data-i18n="hero_title_accent">sem fila</span> <span data-i18n="hero_title_2">e com alma de empório.</span></h1>
+        <p class="hero-lead" data-i18n="hero_lead">Padaria quente, hortifruti no ponto, carnes selecionadas e adega curada — com atendimento que lembra nome, gosto e rotina.</p>
+        <div class="hero-actions">
+          <button class="btn btn-wa" type="button" data-ev-wa="delivery" data-i18n="hero_cta_delivery">Pedir pelo WhatsApp</button>
+          <button class="btn btn-ghost" type="button" data-ev-route data-i18n="hero_cta_route">Ver rota</button>
+        </div>
+        <div class="hero-chips">
+          <span class="chip" data-i18n="chip_1">Delivery até 19h</span>
+          <span class="chip" data-i18n="chip_2">Atendimento PT · ES</span>
+          <span class="chip" data-i18n="chip_3">Produtores locais</span>
+        </div>
+      </div>
+      <div class="hero-panel ev-reveal">
+        <img src="assets/ev-gads-hero-panel.jpg" alt="Empório Vitório — produtos frescos Barra Sul" width="600" height="480" loading="eager" />
+        <div class="hero-panel-cap">
+          <strong data-i18n="hero_cap_title">Escolhido como para a nossa mesa</strong>
+          <span data-i18n="hero_cap_text">Frutas, pães, carnes e vinhos com curadoria diária na Barra Sul.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap strip-grid">
+      <div class="strip-item"><span data-i18n="strip_1_label">Fresh</span><span data-i18n="strip_1">Seleção diária</span></div>
+      <div class="strip-item"><span data-i18n="strip_2_label">Human</span><span data-i18n="strip_2">Atendimento humano</span></div>
+      <div class="strip-item"><span data-i18n="strip_3_label">Local</span><span data-i18n="strip_3">Produtores da região</span></div>
+      <div class="strip-item"><span data-i18n="strip_4_label">Fast</span><span data-i18n="strip_4">Delivery ágil</span></div>
+    </div>
+  </div>
+
+  <section id="categorias">
+    <div class="wrap ev-reveal">
+      <div class="section-head">
+        <h2 data-i18n="cat_title">Tudo para a semana — e para o momento especial</h2>
+        <p data-i18n="cat_sub">Quatro universos, um só lugar. Organizado para você comprar rápido e bem.</p>
+      </div>
+      <div class="cat-grid">
+        <article class="cat-card cat-padaria">
+          <div class="tag" data-i18n="cat_1_tag">Padaria</div>
+          <h3 data-i18n="cat_1_title">Pães &amp; doces</h3>
+          <p data-i18n="cat_1_text">Macios, quentinhos e irresistíveis — terça com promoção fixa.</p>
+        </article>
+        <article class="cat-card cat-horti">
+          <div class="tag" data-i18n="cat_2_tag">Hortifruti</div>
+          <h3 data-i18n="cat_2_title">Frescor real</h3>
+          <p data-i18n="cat_2_text">Frutas e verduras colhidas no ponto — quinta promocional.</p>
+        </article>
+        <article class="cat-card cat-carnes">
+          <div class="tag" data-i18n="cat_3_tag">Açougue</div>
+          <h3 data-i18n="cat_3_title">Cortes especiais</h3>
+          <p data-i18n="cat_3_text">Seleção premium para o dia a dia ou jantar especial.</p>
+        </article>
+        <article class="cat-card cat-mercado">
+          <div class="tag" data-i18n="cat_4_tag">Mercado</div>
+          <h3 data-i18n="cat_4_title">Prateleira completa</h3>
+          <p data-i18n="cat_4_text">Mantimentos, adega e itens do dia a dia — tudo no mesmo lugar.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap ev-reveal">
+      <div class="promo-band">
+        <div>
+          <h2><span data-i18n="promo_title_1">Promoções que</span> <span class="accent-gold" data-i18n="promo_title_accent">viram hábito</span></h2>
+          <p style="margin:0;opacity:0.88;line-height:1.6" data-i18n="promo_sub">Rotina inteligente para quem mora ou passa temporada na Barra Sul.</p>
+        </div>
+        <ul class="promo-list">
+          <li><strong data-i18n="promo_1_day">Terça</strong><span data-i18n="promo_1">Padaria com descontos em pães e doces</span></li>
+          <li><strong data-i18n="promo_2_day">Quinta</strong><span data-i18n="promo_2">Hortifruti com preços promocionais</span></li>
+          <li><strong data-i18n="promo_3_day">Fim de semana</strong><span data-i18n="promo_3">Ofertas exclusivas sexta a domingo</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="delivery">
+    <div class="wrap split ev-reveal">
+      <div class="split-media">
+        <img src="assets/ev-gads-delivery.jpg" alt="Delivery Empório Vitório" width="600" height="420" loading="lazy" />
+      </div>
+      <div class="split-copy">
+        <div class="section-head" style="margin-bottom:0">
+          <h2 data-i18n="delivery_title">Delivery na palma da mão</h2>
+          <p data-i18n="delivery_sub">Peça pelo WhatsApp ou iFood e receba fresquinho — com a mesma qualidade da loja.</p>
+        </div>
+        <div class="benefits">
+          <div class="benefit">
+            <div class="benefit-icon">⚡</div>
+            <div><strong data-i18n="ben_1_t">Entrega ágil</strong><span data-i18n="ben_1_d">Equipe dedicada assim que o pedido chega.</span></div>
+          </div>
+          <div class="benefit">
+            <div class="benefit-icon">💬</div>
+            <div><strong data-i18n="ben_2_t">WhatsApp ou iFood</strong><span data-i18n="ben_2_d">Canal que preferir — atendimento humano.</span></div>
+          </div>
+          <div class="benefit">
+            <div class="benefit-icon">🕖</div>
+            <div><strong data-i18n="ben_3_t">Até 19h</strong><span data-i18n="ben_3_d">Horário flexível para o seu dia na Barra Sul.</span></div>
+          </div>
+        </div>
+        <button class="btn btn-wa" type="button" data-ev-wa="delivery" data-i18n="delivery_cta">Quero pedir agora</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="depoimentos" style="background:var(--ev-bg-muted);border-block:1px solid var(--line)">
+    <div class="wrap ev-reveal">
+      <div class="section-head">
+        <h2 data-i18n="reviews_title">Quem compra, recomenda</h2>
+        <p data-i18n="reviews_sub">Depoimentos reais de clientes da Barra Sul — avaliações Google.</p>
+      </div>
+      <div class="test-grid">
+        <article class="test-card">
+          <div class="stars">★★★★★</div>
+          <p>"Sempre muito bom, variedade impecável e atendimento fantástico. Frutas e verduras fresquinhas sempre."</p>
+          <div class="test-meta"><strong>Lisiane Silva</strong><span>Barra Sul</span></div>
+        </article>
+        <article class="test-card">
+          <div class="stars">★★★★★</div>
+          <p>"Melhor supermercado de Balneário Camboriú. Atendimento maravilhoso, padaria excelente e carrinho pet 🐶"</p>
+          <div class="test-meta"><strong>Leonardo Davi</strong><span>Barra Sul</span></div>
+        </article>
+        <article class="test-card">
+          <div class="stars">★★★★★</div>
+          <p>"Loja organizada, ambiente aconchegante, cervejas geladas, pão excelente e atendimento cordial."</p>
+          <div class="test-meta"><strong>Gilmara Soares</strong><span>Barra Sul</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="local">
+    <div class="wrap ev-reveal">
+      <div class="location">
+        <div class="location-copy">
+          <div class="section-head" style="margin-bottom:0.5rem">
+            <h2 data-i18n="loc_title">Seu mercado preferido da Barra Sul</h2>
+          </div>
+          <address>
+            Av. Brasil, 3524 — Barra Sul<br />
+            Balneário Camboriú · SC<br />
+            <span data-i18n="loc_phone">Tel:</span> (47) 3514-6031
+          </address>
+          <div style="display:flex;flex-wrap:wrap;gap:0.6rem">
+            <button class="btn btn-route" type="button" data-ev-route data-i18n="loc_route">Ver rota</button>
+            <button class="btn btn-outline" type="button" data-ev-call data-i18n="loc_call">Ligar</button>
+            <button class="btn btn-wa" type="button" data-ev-wa="geral" data-i18n="loc_wa">WhatsApp</button>
+          </div>
+        </div>
+        <div class="location-map" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap ev-reveal">
+      <div class="section-head" style="text-align:center;margin-inline:auto">
+        <h2 data-i18n="faq_title">Perguntas frequentes</h2>
+      </div>
+      <div class="faq">
+        <div class="ev-faq-item is-open">
+          <button class="ev-faq-q" type="button" data-i18n="faq_1_q">O delivery é rápido?</button>
+          <div class="ev-faq-a"><p data-i18n="faq_1_a">Sim. Trabalhamos com iFood e WhatsApp. Cada pedido é separado com agilidade e cuidado.</p></div>
+        </div>
+        <div class="ev-faq-item">
+          <button class="ev-faq-q" type="button" data-i18n="faq_2_q">Como garantem a qualidade?</button>
+          <div class="ev-faq-a"><p data-i18n="faq_2_a">Nossa equipe seleciona frutas, verduras, pães, carnes e vinhos como se fosse para a própria mesa.</p></div>
+        </div>
+        <div class="ev-faq-item">
+          <button class="ev-faq-q" type="button" data-i18n="faq_3_q">É mais caro que supermercado?</button>
+          <div class="ev-faq-a"><p data-i18n="faq_3_a">Oferecemos valor: produtos que duram mais, menos desperdício e atendimento que poupa tempo.</p></div>
+        </div>
+        <div class="ev-faq-item">
+          <button class="ev-faq-q" type="button" data-i18n="faq_4_q">Atendem em espanhol?</button>
+          <div class="ev-faq-a"><p data-i18n="faq_4_a">Sim — equipe preparada para turistas e moradores hispanohablantes na Barra Sul.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <span>© Empório Vitório · Barra Sul, BC</span>
+      <span data-i18n="footer_credit">Experiência digital · Veltrus</span>
+    </div>
+  </footer>
+
+  <div id="ev-sticky" aria-hidden="true">
+    <div class="sticky-inner">
+      <span class="sticky-label" data-i18n="sticky_label">Empório Vitório · peça agora</span>
+      <button class="btn btn-wa" type="button" data-ev-wa="delivery" data-i18n="sticky_wa">WhatsApp</button>
+      <button class="btn btn-outline" type="button" data-ev-call style="background:#fff;color:var(--ev-ink)" data-i18n="sticky_call">Ligar</button>
+      <button class="btn btn-route" type="button" data-ev-route data-i18n="sticky_route">Rota</button>
+    </div>
+  </div>
+
+  <div id="ev-overlay" aria-hidden="true">
+    <div id="ev-modal" role="dialog" aria-modal="true" aria-labelledby="ev-title">
+      <button id="ev-close" type="button" aria-label="Fechar">×</button>
+      <h2 id="ev-title" data-i18n="modal_title">Fale conosco</h2>
+      <p data-i18n="modal_sub">Deixe seu contato para abrirmos o WhatsApp com sua mensagem personalizada.</p>
+      <form id="ev-form">
+        <div class="ev-field">
+          <label for="ev-nome" data-i18n="modal_name">Nome</label>
+          <input id="ev-nome" name="nome" type="text" autocomplete="name" required />
+        </div>
+        <div class="ev-field">
+          <label for="ev-telefone" data-i18n="modal_phone">WhatsApp / telefone</label>
+          <input id="ev-telefone" name="telefone" type="tel" autocomplete="tel" required />
+        </div>
+        <button class="btn btn-wa" type="submit" style="width:100%" data-i18n="modal_submit">Continuar no WhatsApp</button>
+      </form>
+      <button class="ev-skip" id="ev-skip" type="button" data-i18n="modal_skip">Prefiro ir direto, sem cadastro</button>
+    </div>
+  </div>
+
+  <script>
+    window.EV_I18N = {
+      pt: {
+        nav_categories: 'Categorias', nav_delivery: 'Delivery', nav_reviews: 'Depoimentos', nav_location: 'Como chegar',
+        cta_wa_short: 'WhatsApp',
+        hero_eyebrow: 'Barra Sul · Balneário Camboriú',
+        hero_title_1: 'Seu mercado de bairro,', hero_title_accent: 'sem fila', hero_title_2: 'e com alma de empório.',
+        hero_lead: 'Padaria quente, hortifruti no ponto, carnes selecionadas e adega curada — com atendimento que lembra nome, gosto e rotina.',
+        hero_cta_delivery: 'Pedir pelo WhatsApp', hero_cta_route: 'Ver rota',
+        chip_1: 'Delivery até 19h', chip_2: 'Atendimento PT · ES', chip_3: 'Produtores locais',
+        hero_cap_title: 'Escolhido como para a nossa mesa',
+        hero_cap_text: 'Frutas, pães, carnes e vinhos com curadoria diária na Barra Sul.',
+        strip_1_label: 'Fresh', strip_1: 'Seleção diária',
+        strip_2_label: 'Human', strip_2: 'Atendimento humano',
+        strip_3_label: 'Local', strip_3: 'Produtores da região',
+        strip_4_label: 'Fast', strip_4: 'Delivery ágil',
+        cat_title: 'Tudo para a semana — e para o momento especial',
+        cat_sub: 'Quatro universos, um só lugar. Organizado para você comprar rápido e bem.',
+        cat_1_tag: 'Padaria', cat_1_title: 'Pães & doces', cat_1_text: 'Macios, quentinhos e irresistíveis — terça com promoção fixa.',
+        cat_2_tag: 'Hortifruti', cat_2_title: 'Frescor real', cat_2_text: 'Frutas e verduras colhidas no ponto — quinta promocional.',
+        cat_3_tag: 'Açougue', cat_3_title: 'Cortes especiais', cat_3_text: 'Seleção premium para o dia a dia ou jantar especial.',
+        cat_4_tag: 'Mercado', cat_4_title: 'Prateleira completa', cat_4_text: 'Mantimentos, adega e itens do dia a dia — tudo no mesmo lugar.',
+        promo_title_1: 'Promoções que', promo_title_accent: 'viram hábito', promo_sub: 'Rotina inteligente para quem mora ou passa temporada na Barra Sul.',
+        promo_1_day: 'Terça', promo_1: 'Padaria com descontos em pães e doces',
+        promo_2_day: 'Quinta', promo_2: 'Hortifruti com preços promocionais',
+        promo_3_day: 'Fim de semana', promo_3: 'Ofertas exclusivas sexta a domingo',
+        delivery_title: 'Delivery na palma da mão',
+        delivery_sub: 'Peça pelo WhatsApp ou iFood e receba fresquinho — com a mesma qualidade da loja.',
+        ben_1_t: 'Entrega ágil', ben_1_d: 'Equipe dedicada assim que o pedido chega.',
+        ben_2_t: 'WhatsApp ou iFood', ben_2_d: 'Canal que preferir — atendimento humano.',
+        ben_3_t: 'Até 19h', ben_3_d: 'Horário flexível para o seu dia na Barra Sul.',
+        delivery_cta: 'Quero pedir agora',
+        reviews_title: 'Quem compra, recomenda', reviews_sub: 'Depoimentos reais de clientes da Barra Sul — avaliações Google.',
+        loc_title: 'Seu mercado preferido da Barra Sul', loc_phone: 'Tel:',
+        loc_route: 'Ver rota', loc_call: 'Ligar', loc_wa: 'WhatsApp',
+        faq_title: 'Perguntas frequentes',
+        faq_1_q: 'O delivery é rápido?', faq_1_a: 'Sim. Trabalhamos com iFood e WhatsApp. Cada pedido é separado com agilidade e cuidado.',
+        faq_2_q: 'Como garantem a qualidade?', faq_2_a: 'Nossa equipe seleciona frutas, verduras, pães, carnes e vinhos como se fosse para a própria mesa.',
+        faq_3_q: 'É mais caro que supermercado?', faq_3_a: 'Oferecemos valor: produtos que duram mais, menos desperdício e atendimento que poupa tempo.',
+        faq_4_q: 'Atendem em espanhol?', faq_4_a: 'Sim — equipe preparada para turistas e moradores hispanohablantes na Barra Sul.',
+        footer_credit: 'Experiência digital · Veltrus',
+        sticky_label: 'Empório Vitório · peça agora', sticky_wa: 'WhatsApp', sticky_call: 'Ligar', sticky_route: 'Rota',
+        modal_title: 'Fale conosco', modal_sub: 'Deixe seu contato para abrirmos o WhatsApp com sua mensagem personalizada.',
+        modal_name: 'Nome', modal_phone: 'WhatsApp / telefone',
+        modal_submit: 'Continuar no WhatsApp', modal_skip: 'Prefiro ir direto, sem cadastro'
+      },
+      es: {
+        nav_categories: 'Categorías', nav_delivery: 'Delivery', nav_reviews: 'Opiniones', nav_location: 'Cómo llegar',
+        cta_wa_short: 'WhatsApp',
+        hero_eyebrow: 'Barra Sul · Balneário Camboriú',
+        hero_title_1: 'Tu mercado de barrio,', hero_title_accent: 'sin filas', hero_title_2: 'y con alma de emporio.',
+        hero_lead: 'Panadería caliente, frutas y verduras en su punto, carnes seleccionadas y adega curada — con atención que recuerda tu nombre y tu rutina.',
+        hero_cta_delivery: 'Pedir por WhatsApp', hero_cta_route: 'Ver ruta',
+        chip_1: 'Delivery hasta 19h', chip_2: 'Atención PT · ES', chip_3: 'Productores locales',
+        hero_cap_title: 'Elegido como para nuestra mesa',
+        hero_cap_text: 'Frutas, panes, carnes y vinos con curaduría diaria en Barra Sul.',
+        strip_1_label: 'Fresh', strip_1: 'Selección diaria',
+        strip_2_label: 'Human', strip_2: 'Atención humana',
+        strip_3_label: 'Local', strip_3: 'Productores de la región',
+        strip_4_label: 'Fast', strip_4: 'Delivery ágil',
+        cat_title: 'Todo para la semana — y para el momento especial',
+        cat_sub: 'Cuatro universos, un solo lugar. Organizado para comprar rápido y bien.',
+        cat_1_tag: 'Panadería', cat_1_title: 'Panes y dulces', cat_1_text: 'Suaves, calientes e irresistibles — martes con promoción fija.',
+        cat_2_tag: 'Frutas y verduras', cat_2_title: 'Frescura real', cat_2_text: 'Cosechadas en su punto — jueves promocional.',
+        cat_3_tag: 'Carnicería', cat_3_title: 'Cortes especiales', cat_3_text: 'Selección premium para el día a día o cena especial.',
+        cat_4_tag: 'Mercado', cat_4_title: 'Estantería completa', cat_4_text: 'Despensa, adega e ítems del día a día — todo en un solo lugar.',
+        promo_title_1: 'Promociones que', promo_title_accent: 'se vuelven hábito', promo_sub: 'Rutina inteligente para quien vive o pasa temporada en Barra Sul.',
+        promo_1_day: 'Martes', promo_1: 'Panadería con descuentos en panes y dulces',
+        promo_2_day: 'Jueves', promo_2: 'Frutas y verduras con precios promocionales',
+        promo_3_day: 'Fin de semana', promo_3: 'Ofertas exclusivas viernes a domingo',
+        delivery_title: 'Delivery en la palma de la mano',
+        delivery_sub: 'Pida por WhatsApp o iFood y reciba fresco — con la misma calidad de la tienda.',
+        ben_1_t: 'Entrega ágil', ben_1_d: 'Equipo dedicado en cuanto llega el pedido.',
+        ben_2_t: 'WhatsApp o iFood', ben_2_d: 'El canal que prefiera — atención humana.',
+        ben_3_t: 'Hasta 19h', ben_3_d: 'Horario flexible para su día en Barra Sul.',
+        delivery_cta: 'Quiero pedir ahora',
+        reviews_title: 'Quien compra, recomienda', reviews_sub: 'Testimonios reales de clientes de Barra Sul — reseñas Google.',
+        loc_title: 'Su mercado favorito de Barra Sul', loc_phone: 'Tel:',
+        loc_route: 'Ver ruta', loc_call: 'Llamar', loc_wa: 'WhatsApp',
+        faq_title: 'Preguntas frecuentes',
+        faq_1_q: '¿El delivery es rápido?', faq_1_a: 'Sí. Trabajamos con iFood y WhatsApp. Cada pedido se prepara con agilidad y cuidado.',
+        faq_2_q: '¿Cómo garantizan la calidad?', faq_2_a: 'Nuestro equipo selecciona frutas, verduras, panes, carnes y vinos como para la propia mesa.',
+        faq_3_q: '¿Es más caro que el supermercado?', faq_3_a: 'Ofrecemos valor: productos que duran más, menos desperdicio y atención que ahorra tiempo.',
+        faq_4_q: '¿Atienden en español?', faq_4_a: 'Sí — equipo preparado para turistas y residentes hispanohablantes en Barra Sul.',
+        footer_credit: 'Experiencia digital · Veltrus',
+        sticky_label: 'Empório Vitório · pida ahora', sticky_wa: 'WhatsApp', sticky_call: 'Llamar', sticky_route: 'Ruta',
+        modal_title: 'Hable con nosotros', modal_sub: 'Deje su contacto para abrir WhatsApp con su mensaje personalizado.',
+        modal_name: 'Nombre', modal_phone: 'WhatsApp / teléfono',
+        modal_submit: 'Continuar en WhatsApp', modal_skip: 'Prefiero ir directo, sin registro'
+      }
+    };
+  </script>
+  <script src="ev-tracking-v1.js"></script>
+</body>
+</html>
